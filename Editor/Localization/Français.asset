@@ -332,3 +332,66 @@ MonoBehaviour:
     content:
       text: Want to help with the translation? Join our server at https://discord.vrlabs.dev.
       tooltip: 
+  - keyName: Params_OverParamMemoryWarning
+    content:
+      text: "Les param\xE8tres synchronis\xE9s utilisent plus de m\xE8moire que ce qui est authoris\xE9, l'avatar ne pourra être upload\xE9"
+      tooltip: 
+  - keyName: Params_BitWidth
+    content:
+      text: Bits
+      tooltip: "Quantit\xE9e de bits utilis\xE9 par le param\xE8tre, avec plus de
+        bits vous obtenez une meilleure pr\xE9cision ou une game de valeur plus large
+        en fonction du type"
+  - keyName: Params_Representation
+    content:
+      text: "Repr\xE9sentation"
+      tooltip: "Les valeurs sign\xE9es autorisent les valeurs n\xE9gatives, les non
+        sign\xE9es ne sont que positives mais ont une gamme de valeur plus large
+        ou avec plus de pr\xE9cision"
+  - keyName: Params_Unsigned
+    content:
+      text: "Non Sign\xE9"
+      tooltip: 
+  - keyName: Params_Signed
+    content:
+      text: "Sign\xE9"
+      tooltip: 
+  - keyName: Params_LerpDuration
+    content:
+      text: "Dur\xE9e Lerp"
+      tooltip: "Egalement appel\xE9 interpolation lin\xE9aire, d\xE9cris le temps
+        de transition entre deux valeurs"
+  - keyName: Params_LerpDefault
+    content:
+      text: "D\xE9faut"
+      tooltip: 
+  - keyName: Params_LerpCustom
+    content:
+      text: "Personnalis\xE9"
+      tooltip: 
+  - keyName: Params_LerpSeconds
+    content:
+      text: "Dur\xE9e en secondes (0-300)"
+      tooltip: 
+  - keyName: Params_ResetAdvanced
+    content:
+      text: "R\xE9initialiser"
+      tooltip: "R\xE9initialise tout les options avanc\xE9s de param\xE8tres a ces
+        valeurs par d\xE9faut"
+  - keyName: Params_Precision
+    content:
+      text: "Pr\xE9cision"
+      tooltip: 
+  - keyName: Params_Range
+    content:
+      text: Gamme de valeur
+      tooltip: 
+  - keyName: WD_OnlyProblematic
+    content:
+      text: "Afficher uniquement les \xE9tats diff\xE9rents"
+      tooltip: "Afficher uniquement les \xE9tats dont le r\xE9glage Write Default
+        est diff\xE9rent de la majorit\xE9 des autres \xE9tats"
+  - keyName: WD_NoProblematicStates
+    content:
+      text: "Aucun \xE9tat diff\xE9rent de la majorit\xE9"
+      tooltip: "Aucun \xE9tat Write Default incoh\xE9rent n'a \xE9t\xE9 trouv\xE9"
