@@ -279,6 +279,15 @@ MonoBehaviour:
     content:
       text: Write Defaults Liste
       tooltip: 
+  - keyName: WD_OnlyProblematic
+    content:
+      text: Nur abweichende States anzeigen
+      tooltip: Zeigt nur States, deren Write Defaults Einstellung von der Mehrheit
+        abweicht
+  - keyName: WD_NoProblematicStates
+    content:
+      text: Keine States gefunden, die von der Mehrheit abweichen
+      tooltip: 
   - keyName: WD_State
     content:
       text: State
@@ -330,3 +339,56 @@ MonoBehaviour:
     content:
       text: Ignoriere Parameter Limit
       tooltip: 
+  - keyName: Params_OverParamMemoryWarning
+    content:
+      text: Synced Parameter verbrauchen mehr Speicher als erlaubt, der Avatar kann
+        nicht hochgeladen werden
+      tooltip: 
+  - keyName: Params_BitWidth
+    content:
+      text: Bits
+      tooltip: "Anzahl der Bits, die der Parameter nutzt. Mehr Bits ergeben je nach
+        Typ eine h\xF6here Genauigkeit oder einen gr\xF6\xDFeren Wertebereich"
+  - keyName: Params_Representation
+    content:
+      text: Representation
+      tooltip: "Signed erlaubt negative Werte, unsigned nur positive, daf\xFCr mit
+        einem gr\xF6\xDFerem Wertebereich oder mehr Pr\xE4zision"
+  - keyName: Params_Unsigned
+    content:
+      text: Unsigned
+      tooltip: 
+  - keyName: Params_Signed
+    content:
+      text: Signed
+      tooltip: 
+  - keyName: Params_LerpDuration
+    content:
+      text: Interpolationsdauer
+      tooltip: "Eigene Dauer, in der \xC4nderungen von Synced Werten zum neuen Wert
+        interpoliert werden"
+  - keyName: Params_LerpDefault
+    content:
+      text: Standard
+      tooltip: 
+  - keyName: Params_LerpCustom
+    content:
+      text: Benutzerdefiniert
+      tooltip: 
+  - keyName: Params_LerpSeconds
+    content:
+      text: Dauer in Sekunden (0-300)
+      tooltip: 
+  - keyName: Params_Range
+    content:
+      text: Wertebereich
+      tooltip: 
+  - keyName: Params_Precision
+    content:
+      text: Genauigkeit
+      tooltip: 
+  - keyName: Params_ResetAdvanced
+    content:
+      text: "Zur\xFCcksetzen"
+      tooltip: "Setzt alle erweiterten Optionen dieses Parameters auf die Standardwerte
+        zur\xFCck"
