@@ -12,7 +12,7 @@
 
 A tool for managing playable layers and parameters for Avatars 3.0.
 
-![Manager](https://github.com/VRLabs/Avatars-3.0-Manager/blob/feat/dynamic-parameter-bit-widths/Media/Web/Preview.webp?raw=true)
+![Manager](https://github.com/VRLabs/Avatars-3.0-Manager/blob/main/Media/Web/Preview.webp?raw=true)
 
 ### ⬇️ [Download Latest Version](https://github.com/VRLabs/Avatars-3.0-Manager/releases/latest)
 
