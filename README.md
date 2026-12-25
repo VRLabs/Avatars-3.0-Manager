@@ -4,7 +4,7 @@
 
 [![Generic badge](https://img.shields.io/github/downloads/VRLabs/Avatars-3.0-Manager/total?label=Downloads)](https://github.com/VRLabs/Avatars-3.0-Manager/releases/latest)
 [![Generic badge](https://img.shields.io/badge/License-MIT-informational.svg)](https://github.com/VRLabs/Avatars-3.0-Manager/blob/main/LICENSE)
-[![Generic badge](https://img.shields.io/badge/Unity-2019.4.31f1-lightblue.svg)](https://unity3d.com/unity/whats-new/2019.4.31)
+[![Generic badge](https://img.shields.io/badge/Unity-2022.3.22f1-lightblue.svg)](https://unity3d.com/unity/whats-new/2022.3.22)
 [![Generic badge](https://img.shields.io/badge/SDK-AvatarSDK3-lightblue.svg)](https://vrchat.com/home/download)
 
 [![Generic badge](https://img.shields.io/discord/706913824607043605?color=%237289da&label=DISCORD&logo=Discord&style=for-the-badge)](https://discord.vrlabs.dev/)
