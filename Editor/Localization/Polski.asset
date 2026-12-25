@@ -158,6 +158,14 @@ MonoBehaviour:
     content:
       text: Lista WD
       tooltip: 
+  - keyName: WD_OnlyProblematic
+    content:
+      text: "Pokaż tylko różniące się stany"
+      tooltip: "Pokazuje tylko stany z ustawieniem Write Defaults innym niż u większości"
+  - keyName: WD_NoProblematicStates
+    content:
+      text: "Nie znaleziono stanów różniących się od większości"
+      tooltip: 
   - keyName: WD_EmptyStatesWarning
     content:
       text: "Niekt\xF3re stany nie maj\u0105 animacji, co mo\u017Ce by\u0107 problematyczne
@@ -264,7 +272,7 @@ MonoBehaviour:
       tooltip: 
   - keyName: Params_Synced
     content:
-      text: "Zsynchronizowane z sieci\u0105"
+      text: "Zsynchronizowane z siecią"
       tooltip: 
   - keyName: Params_Saved
     content:
@@ -284,7 +292,7 @@ MonoBehaviour:
       tooltip: 
   - keyName: Params_OpenInInspector
     content:
-      text: "Otw\xF3rz zas\xF3b w inspektorze"
+      text: "Otwórz zasób w inspektorze"
       tooltip: 
   - keyName: Params_ExprParams
     content:
@@ -300,7 +308,7 @@ MonoBehaviour:
       tooltip: 
   - keyName: Layers_AddAnimatorToMerge
     content:
-      text: "Dodaj animator do po\u0142\u0105czenia"
+      text: "Dodaj animator do połączenia"
       tooltip: 
   - keyName: Layers_Synced
     content:
@@ -322,15 +330,55 @@ MonoBehaviour:
     content:
       text: "U\u017Cyj domy\u015Bln\u0105 warstw\u0119 VRC"
       tooltip: 
-  - keyName: WD_None
-    content:
-      text: Untranslated Text
-      tooltip: 
-  - keyName: Merger_Animator
-    content:
-      text: Untranslated Text
-      tooltip: 
   - keyName: Settings_HelpMessage
     content:
-      text: Want to help with the translation? Join our server at https://discord.vrlabs.dev.
+      text: Chcesz pomóc z tłumaczeniem? Dołącz do naszego serwera https://discord.vrlabs.dev.
       tooltip: 
+  - keyName: Params_OverParamMemoryWarning
+    content:
+      text: "Zsynchronizowane parametry zajmują więcej pamięci niż dozwolono, ten avatar nie może być wgrany."
+      tooltip: 
+  - keyName: Params_BitWidth
+    content:
+      text: "Bity"
+      tooltip: "Liczba bitów używanych przez parametr. Więcej bitów daje większą precyzję albo większy zakres, zależnie od typu"
+  - keyName: Params_Representation
+    content:
+      text: "Reprezentacja"
+      tooltip: "Ze znakiem pozwala na wartości ujemne, bez znaku tylko na dodatnie, za to z większym zakresem lub precyzją"
+  - keyName: Params_Unsigned
+    content:
+      text: "Bez znaku"
+      tooltip: 
+  - keyName: Params_Signed
+    content:
+      text: "Ze znakiem"
+      tooltip: 
+  - keyName: Params_LerpDuration
+    content:
+      text: "Czas interpolacji"
+      tooltip: "Własny czas, w jakim zsynchronizowane wartości płynnie przechodzą do nowej wartości"
+  - keyName: Params_LerpDefault
+    content:
+      text: "Domyślny"
+      tooltip: 
+  - keyName: Params_LerpCustom
+    content:
+      text: "Własny"
+      tooltip: 
+  - keyName: Params_LerpSeconds
+    content:
+      text: "Czas trwania w sekundach (0-300)"
+      tooltip: 
+  - keyName: Params_Range
+    content:
+      text: "Zakres"
+      tooltip: 
+  - keyName: Params_Precision
+    content:
+      text: "Precyzja"
+      tooltip: 
+  - keyName: Params_ResetAdvanced
+    content:
+      text: "Reset"
+      tooltip: "Przywraca wartości domyślne wszystkich opcji zaawansowanych tego parametru"

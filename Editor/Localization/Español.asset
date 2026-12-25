@@ -329,3 +329,65 @@ MonoBehaviour:
     content:
       text: Want to help with the translation? Join our server at https://discord.vrlabs.dev.
       tooltip: 
+  - keyName: Params_OverParamMemoryWarning
+    content:
+      text: "Los par\xE1metros sincronizados usan m\xE1s memoria de la permitida,
+        el avatar no se puede subir"
+      tooltip: 
+  - keyName: Params_BitWidth
+    content:
+      text: Bits
+      tooltip: "Cantidad de bits que usa el par\xE1metro. Con m\xE1s bits se obtiene
+        mayor precisi\xF3n o un rango m\xE1s amplio, seg\xFAn el tipo"
+  - keyName: Params_Representation
+    content:
+      text: "Representaci\xF3n"
+      tooltip: "Con signo permite valores negativos, sin signo solo permite valores
+        positivos con un rango m\xE1s amplio o mayor precisi\xF3n"
+  - keyName: Params_Unsigned
+    content:
+      text: Sin signo
+      tooltip: 
+  - keyName: Params_Signed
+    content:
+      text: Con signo
+      tooltip: 
+  - keyName: Params_LerpDuration
+    content:
+      text: "Duraci\xF3n de Lerp"
+      tooltip: "Tiempo personalizado que tardan los cambios de un valor sincronizado
+        en interpolarse hasta el nuevo valor"
+  - keyName: Params_LerpDefault
+    content:
+      text: Por defecto
+      tooltip: 
+  - keyName: Params_LerpCustom
+    content:
+      text: Personalizado
+      tooltip: 
+  - keyName: Params_LerpSeconds
+    content:
+      text: "Duraci\xF3n en segundos (0-300)"
+      tooltip: 
+  - keyName: Params_Range
+    content:
+      text: Rango
+      tooltip: 
+  - keyName: Params_Precision
+    content:
+      text: "Precisi\xF3n"
+      tooltip: 
+  - keyName: Params_ResetAdvanced
+    content:
+      text: Restablecer
+      tooltip: "Restablece todas las opciones avanzadas de este par\xE1metro a sus
+        valores por defecto"
+  - keyName: WD_OnlyProblematic
+    content:
+      text: Mostrar solo estados diferentes
+      tooltip: "Muestra solo los estados con una configuraci\xF3n de Write Defaults
+        distinta a la de la mayor\xEDa"
+  - keyName: WD_NoProblematicStates
+    content:
+      text: "No se encontraron estados que difieran de la mayor\xEDa"
+      tooltip: 
