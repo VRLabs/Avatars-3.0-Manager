@@ -12,7 +12,7 @@
 
 A tool for managing playable layers and parameters for Avatars 3.0.
 
-![Manager](https://github.com/VRLabs/Avatars-3.0-Manager/assets/101019309/db3769b4-2782-4fe6-8e83-b34e7fdd2fa6)
+![Manager](https://github.com/VRLabs/Avatars-3.0-Manager/blob/main/Media/Web/Preview.webp?raw=true)
 
 ### ⬇️ [Download Latest Version](https://github.com/VRLabs/Avatars-3.0-Manager/releases/latest)
 
@@ -27,7 +27,7 @@ A tool for managing playable layers and parameters for Avatars 3.0.
 
 This tool merges animator controllers to your avatar's playable layer controllers and syncs to your avatar's expression parameters.
 
-VRCSDK3 version 3.2.0 or later is required.
+VRCSDK3 version 3.10.6 or later is required.
 
 Open VRLabs > Avatars 3.0 Manager from the menu bar. Place your avatar in the "Avatar" field within the opened window.
 
@@ -42,6 +42,26 @@ A suffix is appended to a new parameter if it shares its name with an existing p
 [Cibbi](https://github.com/Cibbi)
 
 [Ksivl](https://github.com/ksivl)
+
+## AI Usage
+
+Since version 2.2.0, AI agents have been used to help speeding up the project development. The main uses are summarized as following:
+- **Coding task**: agents used to speed up the coding effort of features, or bug hunting and fixing. Each change gets reviewed by multiple dev members.
+- **Localization**: whenever we need new localization strings for new features, we asks out translator volunteers to help us in the localization effort. But due to the sporadic nature of the updates, sometimes localization for certain languages will remain incomplete on new updates to the non availability of volunteers for certain languages. To avoid dropping support of those languages, after some time we use AI to cover those localization holes, and we will keep a list of those holes here in the hope of new volunteers coming in to help us verifying/updating the localization with proper human written localizations. We will never implement a new language from scratch using AI, so we encourage people who see their language missing and willing to help to reach us out.
+
+## Localization
+
+This software is localized for the following languages:
+- English
+- German
+- Spanish
+- French
+- Italian
+- Hungarian
+- Polish
+
+List of AI localized keys that currently need human verification:
+- **Spanish**: Params_OverParamMemoryWarning, Params_BitWidth, Params_Representation, Params_Unsigned, Params_Signed, Params_LerpDuration, Params_LerpDefault, Params_LerpCustom, Params_LerpSeconds, Params_Range, Params_Precision, Params_ResetAdvanced, WD_OnlyProblematic, WD_NoProblematicStates
 
 ## License
 
